@@ -1,0 +1,253 @@
+/* Sayfa Genel Ayarı: Siyah arka plan, beyaz metin ve temel kenar boşlukları */
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Open Sans', sans-serif;
+  margin: 0;
+  padding: 25px;
+}
+
+/* --- ÜST MENÜ (NAVİGASYON) --- */
+.ust-menu {
+  background-color: #111827;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  margin-bottom: 25px;
+}
+
+/* Aktif olan sayfanın buton rengini yeşil yapar */
+.aktif-link {
+  background-color: #16a34a !important;
+}
+
+/* --- BAŞLIK SINIFLARI --- */
+.ana-baslik {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  font-size: 34px;
+  color: #22c55e;
+  background-color: #111827;
+  padding: 15px 20px;
+  border-left: 6px solid #22c55e;
+  border-radius: 6px;
+}
+
+.uni-baslik {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+  color: #38bdf8;
+  letter-spacing: 1px;
+  margin-top: 15px;
+}
+
+.alt-baslik {
+  font-weight: 700;
+  color: #facc15;
+  text-transform: uppercase;
+  border-bottom: 2px solid #334155;
+  padding-bottom: 5px;
+  display: inline-block;
+  margin-top: 25px;
+}
+
+.etiket-baslik {
+  display: inline-block;
+  background-color: #1e293b;
+  color: #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  margin-right: 8px;
+  margin-bottom: 10px;
+}
+
+/* --- PROFİL ALANI --- */
+.profil-kutusu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  background-color: #111827;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+}
+
+.profil-resmi {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 3px solid #22c55e;
+  transition: all 0.3s ease;
+}
+
+/* Üzerine gelince hafif büyüme efekti */
+.profil-resmi:hover {
+  transform: scale(1.05);
+}
+
+/* --- PARAGRAF VE LİNK SINIFLARI --- */
+.yazi-kutusu {
+  background-color: #18181b;
+  border: 1px solid #3f3f46;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #d4d4d8;
+  max-width: 900px;
+}
+
+.link-alani {
+  margin: 20px 0;
+}
+
+.ozel-link {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin-right: 10px;
+  margin-bottom: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.ozel-link:hover {
+  background-color: #1d4ed8;
+}
+
+/* --- TABLO TASARIMI (Özgeçmiş, Yetenekler, İletişim) --- */
+.ogrenci-tablosu {
+  width: 100%;
+  max-width: 850px;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  background-color: #111827;
+  border: 2px solid #22c55e;
+  box-shadow: 0 0 15px rgba(34, 197, 94, 0.25);
+}
+
+.ogrenci-tablosu th {
+  background-color: #15803d;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+  padding: 12px 15px;
+  border: 1px solid #22c55e;
+}
+
+.ogrenci-tablosu td {
+  padding: 12px 15px;
+  border: 1px solid #374151;
+  color: #f3f4f6;
+}
+
+.ogrenci-tablosu tbody tr:nth-child(even) {
+  background-color: #1f2937;
+}
+
+.ogrenci-tablosu tbody tr:hover {
+  background-color: #065f46;
+  transition: background-color 0.2s ease;
+}
+
+/* --- VİDEO VE HARİTA KUTULARI --- */
+.medya-kutusu, .harita-kutusu {
+  background-color: #111827;
+  border: 2px solid #22c55e;
+  border-radius: 8px;
+  padding: 15px;
+  max-width: 750px;
+  margin-top: 10px;
+}
+
+.proje-videosu {
+  width: 100%;
+  border-radius: 6px;
+  display: block;
+}
+
+.harita-cerceve {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  border-radius: 6px;
+}
+
+/* --- İLETİŞİM FORMU --- */
+.iletisim-formu {
+  background-color: #111827;
+  border: 1px solid #374151;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+  margin-top: 10px;
+}
+
+.iletisim-formu label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.form-girdi {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: #1f2937;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  color: #ffffff;
+  font-family: 'Open Sans', sans-serif;
+  box-sizing: border-box;
+}
+
+.form-buton {
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* --- TIKLAYINCA SAĞA KAYAN ETKİLEŞİMLİ RESİM --- */
+.kayan-resim-alani {
+  position: relative;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.gizli-tik {
+  display: none;
+}
+
+.resim-etiketi {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  left: 0;
+  transition: left 1.2s ease;
+}
+
+.ters-resim {
+  display: block;
+  width: 350px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  transition: width 0.3s ease, opacity 0.3s ease;
+}
+
+.resim-etiketi:hover .ters-resim {
+  width: 280px;
+  opacity: 0.9;
+}
+
+.gizli-tik:checked + .resim-etiketi {
+  left: calc(100% - 350px);
+}

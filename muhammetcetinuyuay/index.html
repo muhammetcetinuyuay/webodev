@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <!-- Sayfa karakter seti, başlık, mobil uyum ve yazı tipi bağlantıları -->
+  <meta charset="UTF-8">
+  <title>Muhammet Çetin Uyuay | Öğrenci Bilgi & Portfolyo Sistemi</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Muhammet Çetin Uyuay">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="resimler/bozok.jpg">
+  <link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+
+  <!-- Saf CSS sayfa geçiş kontrolleri (JavaScript kullanmadan sağ paneli değiştirir) -->
+  <input type="radio" name="sekme" id="tab-genel" class="gizli" checked>
+  <input type="radio" name="sekme" id="tab-egitim" class="gizli">
+  <input type="radio" name="sekme" id="tab-projeler" class="gizli">
+  <input type="radio" name="sekme" id="tab-sertifikalar" class="gizli">
+  <input type="radio" name="sekme" id="tab-iletisim" class="gizli">
+
+  <!-- Üst kurumsal üniversite şeridi -->
+  <div class="ust-bar">
+    <div class="kapsayici ust-hiza">
+      <a href="https://bozok.edu.tr" target="_blank" class="kurum-link">
+        <img src="resimler/bozok.jpg" alt="Bozok Üniversitesi Logosu" class="yuvarlak-logo">
+        <div>
+          <h6 class="kurum-adi">YOZGAT BOZOK ÜNİVERSİTESİ</h6>
+          <p class="soluk-yazi">Kişisel Tanıtım Sayfası</p>
+        </div>
+      </a>
+      <span class="koyu-rozet">2026 GÜZ DÖNEMİ • AKTİF ÖĞRENCİ</span>
+    </div>
+  </div>
+
+  <!-- Ana iki sütunlu AVESİS düzeni (Sol profil menüsü + Sağ içerik paneli) -->
+  <div class="kapsayici ana-alan">
+
+    <!-- SOL PANEL: Profil bilgileri ve dikey sayfa geçiş menüsü -->
+    <div class="sol-panel">
+      <div class="profil-ust">
+        <img src="resimler/profilresmi.jpg.jpeg" alt="Muhammet Çetin Uyuay" class="profil-resmi">
+        <h2 class="profil-isim">Muhammet Çetin Uyuay</h2>
+        <p class="soluk-yazi">Bilgisayar Programcılığı 1. Sınıf</p>
+        <span class="kirmizi-rozet">Öğrenci No: 36301126044</span>
+      </div>
+
+      <!-- Sağdaki sayfaları açan dikey menü butonları -->
+      <label for="tab-genel" class="menu-link link-1">Genel Bilgiler & Biyografi</label>
+      <label for="tab-egitim" class="menu-link link-2">Eğitim, Deneyim & Hedefler</label>
+      <label for="tab-projeler" class="menu-link link-3">Projeler, Yetenek & Video</label>
+      <label for="tab-sertifikalar" class="menu-link link-4">Sertifikalarım</label>
+      <label for="tab-iletisim" class="menu-link link-5">İletişim & Konum Haritası</label>
+
+      <a href="https://bozok.edu.tr" target="_blank" class="btn gri-btn tam-btn">Bozok Üniversitesi Web Sitesi</a>
+    </div>
+
+    <!-- SAĞ PANEL: Seçilen menüye göre değişen 5 ayrı sayfa bölümü -->
+    <div class="sag-panel">
+
+      <!-- =================================================================== -->
+      <!-- 1. SAYFA: GENEL BİLGİLER, METRİKLER VE DETAYLI BİYOGRAFİ            -->
+      <!-- =================================================================== -->
+      <div class="sayfa icerik-genel">
+        <div class="kart">
+          <h1 class="kart-baslik">Genel Bilgiler</h1>
+          <p class="bilgi-satiri"><strong>Kurum Bilgileri:</strong> Yozgat Bozok Üniversitesi, Boğazlıyan Meslek Yüksekokulu, Bilgisayar Teknolojileri Bölümü, Bilgisayar Programcılığı Pr.</p>
+          <p class="bilgi-satiri"><strong>Yazılım & Geliştirme Alanları:</strong> Python, PHP, C#, C++, Java, JavaScript, ASP.NET, HTML5, CSS3, SQL, Arduino, Android Studio</p>
+          <p class="bilgi-satiri"><strong>Endüstriyel Üretim & Ofis:</strong> Spincat CNC, ArtCAM, SolidCAM, AlphaCAM, Camotics, RolandDG, MS Excel, Photoshop & Illustrator</p>
+
+          <!-- Çalışma alanı rozetleri -->
+          <div class="etiket-alani">
+            <span class="alan-rozet">Python & C#</span>
+            <span class="alan-rozet">PHP & ASP.NET</span>
+            <span class="alan-rozet">HTML5, CSS3 & JS</span>
+            <span class="alan-rozet">C++ & Java</span>
+            <span class="alan-rozet">SQL & Veritabanı</span>
+            <span class="alan-rozet">Arduino & Android Studio</span>
+            <span class="alan-rozet">CNC & CAD/CAM</span>
+          </div>
+        </div>
+
+        <!-- 4'lü akademik ve teknik metrik kutuları -->
+        <div class="kart">
+          <h3 class="kart-baslik">Akademik & Kariyer Metrikleri</h3>
+          <div class="esnek-satir">
+            <div class="ic-kutu metrik"><span class="metrik-sayi">12+</span><span class="metrik-ad">Programlama Dili & Araç</span></div>
+            <div class="ic-kutu metrik"><span class="metrik-sayi">4 Firma</span><span class="metrik-ad">Staj & İş Tecrübesi</span></div>
+            <div class="ic-kutu metrik"><span class="metrik-sayi">2209-A</span><span class="metrik-ad">TÜBİTAK KampüsDB Projesi</span></div>
+            <div class="ic-kutu metrik"><span class="metrik-sayi">4 Aşama</span><span class="metrik-ad">Yatay Geçiş - DGS - Master</span></div>
+          </div>
+        </div>
+
+        <!-- Biyografi: Ben Kimim, Neler Yaptım ve Neler Yapacağım -->
+        <div class="kart">
+          <h3 class="kart-baslik">Biyografi</h3>
+          <p class="metin">
+            4 yaşımdan beri bilgisayar kullanan; donanım ve yazılımları kurcalamayı, oyun dünyasını keşfetmeyi ve kendi ellerimle yeni bir şeyler üretmeyi seven, hayal gücü yüksek bir teknoloji tutkunuyum. Lise eğitimimi <strong>Veliköy Mesleki ve Teknik Anadolu Lisesi</strong> Bilişim Teknolojileri alanında tamamlayarak yazılım geliştirme sertifikamı aldım ve bu süreçte Python, PHP, C#, C++, Java, JavaScript, ASP.NET, HTML, CSS, SQL, Arduino ile Android Studio teknolojileri hakkında sağlam temeller edindim.
+          </p>
+          <p class="metin">
+            <strong>Neler Yaptım?</strong> Lise 12. sınıfta <strong>BTB Reklam</strong> firmasında 1 yıl staj yaparak Spincat CNC makinesi ile ArtCAM, SolidCAM, AlphaCAM ve Camotics yazılımlarını öğrendim; ayrıca RolandDG baskı makineleri, tabela üretimi, demir kesim ve kaynak uygulamalarında aktif görev aldım. Mezuniyet sonrası eğitimime 1,5 yıl ara vererek sırasıyla <strong>ReklamArt</strong>'ta üretim ve CNC alanında, <strong>Kalyon Hırdavat</strong>'ta satış danışmanı olarak (Excel ve Office programlarında yetkinlik kazanarak) ve Türkiye'nin yabancı sermayeli en büyük beyaz eşya üreticisi <strong>B/S/H</strong> bünyesinde <strong>Kalite Kontrol Sorumlusu</strong> olarak çalıştım. Ardından akademiye dönerek <strong>Yozgat Bozok Üniversitesi Boğazlıyan MYO Bilgisayar Programcılığı</strong> bölümünü kazandım; şu anda danışman hocam <strong>Ecem Ecemiş Elmacı</strong> ile birlikte TÜBİTAK 2209-A kapsamında öğrenci not paylaşımına yönelik <strong>KampüsDB</strong> uygulamasını geliştiriyorum.
+          </p>
+          <p class="metin">
+            <strong>Neler Yapacağım?</strong> Öncelikli hedefim not ortalamamı en üst seviyede tutarak <strong>Boğaziçi, İTÜ, Marmara veya Yıldız Teknik Üniversitesi</strong> gibi köklü kurumlara yatay geçiş yapmak. Ön lisans mezuniyetimin ardından DGS ile <strong>Bilgisayar, Yazılım veya Yapay Zeka Mühendisliği</strong> bölümlerinden birine geçmeyi, sonrasında ise yurt dışında yüksek lisans (Master) yaparak akademik eğitimimi taçlandırmayı planlıyorum. Uzun vadede isteyerek ve çalışarak aşılamayacak hiçbir engel olmadığı inancıyla dünyaca tanınan bir yazılımcı olmayı hedefliyorum.
+          </p>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- 2. SAYFA: EĞİTİM, İŞ DENEYİMİ VE GELECEK HEDEFLERİ TABLOLARI        -->
+      <!-- =================================================================== -->
+      <div class="sayfa icerik-egitim">
+        <div class="kart">
+          <h1 class="kart-baslik">Eğitim Bilgileri ve İş Deneyimi Özeti</h1>
+          <table class="tablo">
+            <thead>
+              <tr><th>Dönem</th><th>Kurum / Firma</th><th>Bölüm / Görev ve Kullanılan Teknolojiler</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>2026 - Devam</td><td>Yozgat Bozok Üniversitesi</td><td>Boğazlıyan MYO • Bilgisayar Programcılığı (1. Sınıf) & TÜBİTAK 2209-A</td></tr>
+              <tr><td>İş Deneyimi</td><td>B/S/H (BSH Ev Aletleri)</td><td>Kalite Kontrol Sorumlusu • Üretim Kalite Standartları ve Süreç Kontrolü</td></tr>
+              <tr><td>İş Deneyimi</td><td>Kalyon Hırdavat</td><td>Satış Danışmanı • MS Excel, Office Programları ve Müşteri Yönetimi</td></tr>
+              <tr><td>İş Deneyimi</td><td>ReklamArt</td><td>CNC Operatörü & Üretim • Spincat CNC, RolandDG Baskı ve Tabela İmalatı</td></tr>
+              <tr><td>12. Sınıf Stajı</td><td>BTB Reklam (1 Yıl)</td><td>Stajyer • ArtCAM, SolidCAM, AlphaCAM, Camotics, CNC, Kaynak ve Baskı</td></tr>
+              <tr><td>Lise Eğitimi</td><td>Veliköy Mesleki ve Teknik Anadolu Lisesi</td><td>Bilişim Teknolojileri Alanı • Yazılım Geliştirme Sertifikası</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Gelecek Hedefleri Yol Haritası Tablosu -->
+        <div class="kart">
+          <h3 class="kart-baslik">Kariyer ve Akademik Hedef Yol Haritası</h3>
+          <table class="tablo">
+            <thead>
+              <tr><th>Aşama</th><th>Hedef</th><th>Planlanan Kurum / Alan</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1. Öncelik</td><td>Yüksek Ortalamayla Yatay Geçiş</td><td>Boğaziçi Üniversitesi, İTÜ, Marmara Üniversitesi veya YTÜ</td></tr>
+              <tr><td>2. Aşama</td><td>DGS ile Mühendislik Tamamlama</td><td>Bilgisayar Mühendisliği, Yazılım Mühendisliği veya Yapay Zeka Mühendisliği</td></tr>
+              <tr><td>3. Aşama</td><td>Yurt Dışı Yüksek Lisans (Master)</td><td>Uluslararası Üniversitelerde İleri Yazılım / Yapay Zeka Uzmanlığı</td></tr>
+              <tr><td>Nihai Vizyon</td><td>Küresel Yazılım Kariyeri</td><td>Dünyaca tanınan ve yenilikçi projelere imza atan bir yazılımcı olmak</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- 3. SAYFA: PROJELER, TEKNİK YETKİNLİKLER, VİDEO VE DÖNÜŞÜM GÖRSELİ   -->
+      <!-- =================================================================== -->
+      <div class="sayfa icerik-projeler">
+        <div class="kart">
+          <h1 class="kart-baslik">Projeler & Araştırma Çalışmaları</h1>
+          <div class="ic-kutu">
+            <span class="kucuk-etiket">TÜBİTAK 2209-A ÜNİVERSİTE ÖĞRENCİLERİ ARAŞTIRMA PROJESİ</span>
+            <h4 class="proje-baslik">KampüsDB: Öğrenci Ders Notu Paylaşım ve Kampüs Platformu</h4>
+            <p class="metin">Danışman hocam <strong>Ecem Ecemiş Elmacı</strong> ile birlikte geliştirdiğim; üniversite öğrencilerinin bölüm bazlı ders notlarını düzenli, güvenilir ve erişilebilir biçimde paylaşmasını sağlayan web tabanlı uygulama projesi.</p>
+          </div>
+          <div class="ic-kutu">
+            <span class="kucuk-etiket">ENDÜSTRİYEL CAD/CAM & ÜRETİM TECRÜBESİ</span>
+            <h4 class="proje-baslik">CNC İşleme, Dijital Baskı ve Tabela Üretim Uygulamaları</h4>
+            <p class="metin">BTB Reklam ve ReklamArt bünyesinde Spincat CNC ve RolandDG makineleri kullanılarak; ArtCAM, SolidCAM, AlphaCAM ve Camotics yazılımlarıyla hazırlanan endüstriyel kesim ve reklam üretim projeleri.</p>
+          </div>
+        </div>
+
+        <!-- Teknik Yetkinlikler Tablosu -->
+        <div class="kart">
+          <h3 class="kart-baslik">Teknik Yetkinlikler ve Yazılım Bilgisi</h3>
+          <table class="tablo">
+            <thead>
+              <tr><th>Kategori</th><th>Diller, Programlar ve Sistemler</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Web & Mobil Geliştirme</td><td>HTML5, CSS3, JavaScript, PHP, ASP.NET, Android Studio</td></tr>
+              <tr><td>Programlama & Donanım</td><td>Python, C#, C++, Java, SQL (Veritabanı), Arduino</td></tr>
+              <tr><td>CAD/CAM & Endüstriyel</td><td>ArtCAM, SolidCAM, AlphaCAM, Camotics, Spincat CNC, RolandDG</td></tr>
+              <tr><td>Ofis & Tasarım Araçları</td><td>Microsoft Excel , MS Office, Adobe Photoshop, Illustrator</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Tanıtım videosu (<video> etiketi - resimler klasöründen) -->
+        <div class="kart">
+          <h3 class="kart-baslik">Proje Tanıtım Videosu</h3>
+          <video class="medya" controls poster="resimler/bozok.jpg">
+            <source src="resimler/tanitim.mp4" type="video/mp4">
+            Tarayıcınız video etiketini desteklemiyor.
+          </video>
+        </div>
+
+        <!-- Tıklayınca sağa kayarken bugünkü halinden gelecekteki hedefine dönüşen görsel -->
+        <div class="kart">
+          <h3 class="kart-baslik">Gelecek Vizyonu Önizleme (Dönüşümü Görmek İçin Fotoğrafa Tıklayın)</h3>
+          <div class="ic-kutu">
+            <input type="checkbox" id="gelecegekaydir" class="gizli">
+            <label for="gelecegekaydir" class="resim-etiketi" title="Dönüşümü görmek için tıklayın">
+              <img src="resimler/bugun.jpeg" alt="Bugünkü Halim" class="ters-resim foto-bugun">
+              <img src="resimler/hedef.jpeg" alt="Gelecekteki Hedefim" class="ters-resim foto-hedef">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- 4. SAYFA: SERTİFİKALARIM (TIKLAYINCA ORTADA BÜYÜYEN 3 BELGE)         -->
+      <!-- =================================================================== -->
+      <div class="sayfa icerik-sertifikalar">
+        <div class="kart">
+          <h1 class="kart-baslik">Sertifikalarım & Mesleki Yeterlilik Belgelerim</h1>
+          <p class="metin">Eğitim ve mesleki gelişim sürecimde edindiğim resmi sertifika ve yeterlilik belgeleri aşağıda yer almaktadır (büyütmek için üzerine tıklayabilirsiniz):</p>
+
+          <!-- 3 Sertifikanın Görsel Kartları (tıklanınca sayfa ortasında büyür) -->
+          <div class="esnek-satir">
+
+            <!-- 1. Sertifika -->
+            <div class="ic-kutu sertifika-kutu">
+              <input type="checkbox" id="sertifika-1" class="gizli sertifika-sec">
+              <label for="sertifika-1" class="sertifika-etiket" title="Büyütmek / kapatmak için tıklayın">
+                <img src="resimler/bilgiteknoloji.png" alt="Bilgi Teknolojileri'ne Giriş Sertifikası" class="sertifika-img">
+              </label>
+              <h4 class="proje-baslik">Bilgi Teknolojileri'ne Giriş Sertifikası</h4>
+              <p class="soluk-yazi">BTK AKADEMİ • 2026</p>
+            </div>
+
+            <!-- 2. Sertifika -->
+            <div class="ic-kutu sertifika-kutu">
+              <input type="checkbox" id="sertifika-2" class="gizli sertifika-sec">
+              <label for="sertifika-2" class="sertifika-etiket" title="Büyütmek / kapatmak için tıklayın">
+                <img src="resimler/cevikproje.png" alt="Çevik Proje Yönetimi Sertifikası" class="sertifika-img">
+              </label>
+              <h4 class="proje-baslik">Çevik Proje Yönetimi Sertifikası</h4>
+              <p class="soluk-yazi">BTK AKADEMİ • 2026</p>
+            </div>
+
+            <!-- 3. Sertifika -->
+            <div class="ic-kutu sertifika-kutu">
+              <input type="checkbox" id="sertifika-3" class="gizli sertifika-sec">
+              <label for="sertifika-3" class="sertifika-etiket" title="Büyütmek / kapatmak için tıklayın">
+                <img src="resimler/projeyonetimi.png" alt="Proje Yönetimi Sertifikası" class="sertifika-img">
+              </label>
+              <h4 class="proje-baslik">Proje Yönetimi Sertifikası</h4>
+              <p class="soluk-yazi">BTK AKADEMİ • 2026</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- 5. SAYFA: İLETİŞİM BİLGİLERİ, SOSYAL HESAPLAR VE KONUM HARİTASI     -->
+      <!-- =================================================================== -->
+      <div class="sayfa icerik-iletisim">
+        <div class="kart">
+          <h1 class="kart-baslik">İletişim Bilgileri & Sosyal Ağlar</h1>
+          <table class="tablo">
+            <thead>
+              <tr><th>İletişim Türü</th><th>Bilgi / Bağlantı</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Adı Soyadı</td><td>Muhammet Çetin Uyuay</td></tr>
+              <tr><td>Öğrenci Numarası</td><td>36301126044</td></tr>
+              <tr><td>Kurumsal E-Posta</td><td>36301126044@ogr.bozok.edu.tr</td></tr>
+              <tr><td>LinkedIn</td><td><a href="https://www.linkedin.com/in/muhammet-%C3%A7etin-uyuay-060514440/" target="_blank" class="tablo-link">linkedin.com/in/muhammet-çetin-uyuay-060514440</a></td></tr>
+              <tr><td>GitHub</td><td><a href="https://github.com/muhammetcetinuyuay" target="_blank" class="tablo-link">github.com/muhammetcetinuyuay</a></td></tr>
+              <tr><td>Eğitim Birimi</td><td>Yozgat Bozok Üniversitesi • Boğazlıyan MYO (Bilgisayar Programcılığı)</td></tr>
+              <tr><td>İkamet / Memleket</td><td>Boğazlıyan (Yozgat) / Çerkezköy (Tekirdağ)</td></tr>
+            </tbody>
+          </table>
+          <div class="buton-satiri">
+            <a href="mailto:36301126044@ogr.bozok.edu.tr" class="btn kirmizi-btn">E-Posta Gönder</a>
+            <a href="https://www.linkedin.com/in/muhammet-%C3%A7etin-uyuay-060514440/" target="_blank" class="btn gri-btn">LinkedIn Profilim</a>
+            <a href="https://github.com/muhammetcetinuyuay" target="_blank" class="btn gri-btn">GitHub Hesabım</a>
+          </div>
+        </div>
+
+        <!-- Konum haritası (<iframe> etiketi ve doğrudan Google Maps pin bağlantısı) -->
+        <div class="kart">
+          <h3 class="kart-baslik">Konum Haritası</h3>
+          <iframe src="https://maps.google.com/maps?q=Bo%C4%9Fazl%C4%B1yan%20Meslek%20Y%C3%BCksekokulu&t=&z=15&ie=UTF8&iwloc=&output=embed" class="medya harita" allowfullscreen="" loading="lazy"></iframe>
+          <div class="buton-satiri">
+            <a href="https://maps.app.goo.gl/DKgNP346s3XS7pC9A" target="_blank" class="btn kirmizi-btn">Seçili Konumu Google Haritalar'da Aç</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Alt bilgi alanı -->
+  <div class="alt-footer">© 2026 Muhammet Çetin Uyuay • Yozgat Bozok Üniversitesi Boğazlıyan Meslek Yüksekokulu</div>
+
+</body>
+</html>
